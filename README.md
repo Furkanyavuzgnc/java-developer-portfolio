@@ -3,6 +3,8 @@
 This repository contains 50 Java projects built during my Java learning journey.  
 The goal of this collection is to strengthen my understanding of software development principles and gain hands-on experience with real-world programming concepts.
 
+➡️ **Continued in Part 2:** [java-developer-portfolio-02](https://github.com/Furkanyavuzgnc/java-developer-portfolio-02) – 100 more projects (051–150), from core Java to algorithms, concurrency, networking, security and Spring Boot.
+
 ---
 
 ## 🚀 About This Repository
